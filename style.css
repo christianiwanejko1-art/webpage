@@ -117,6 +117,7 @@ html, body {
     background-color: teal;
     width: 100%;
     height: auto;
+    overflow-x: hidden
 }
 
 #footerInfo > * {
